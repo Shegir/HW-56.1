@@ -1,0 +1,24 @@
+{
+  "name": "hw56",
+  "version": "1.0.0",
+  "description": "JavaScript homework #56 - Async operations demo",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "private": true,
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "jest": {
+    "transform": {},
+    "testEnvironment": "node",
+    "extensionsToTreatAsEsm": [
+      ".js"
+    ]
+  }
+}
